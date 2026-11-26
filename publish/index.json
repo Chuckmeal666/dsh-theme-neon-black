@@ -1,0 +1,63 @@
+﻿{
+    "format":  1,
+    "title":  {
+                  "en":  "Neon black theme",
+                  "zh":  "黑底荧光绿主题"
+              },
+    "description":  {
+                        "en":  "A single-theme index for dsh-theme-neon-black. Replace the icon URL and publish timestamps after the first npm release.",
+                        "zh":  "dsh-theme-neon-black 的单条目索引。首次发布后请把图标地址与发布时间替换成真实值。"
+                    },
+    "metadata":  {
+                     "categories":  {
+
+                                    },
+                     "labels":  {
+
+                                },
+                     "sortKeys":  {
+
+                                  }
+                 },
+    "plugins":  [
+                    {
+                        "name":  "dsh-theme-neon-black",
+                        "title":  {
+                                      "en":  "Black with neon green",
+                                      "zh":  "黑底荧光绿"
+                                  },
+                        "description":  {
+                                            "en":  "A black DSH theme with neon-green selection frames, an always-on electric composer frame with chasing light bands, WeChat-green sent-message bubbles, and a 30% taller composer.",
+                                            "zh":  "黑底 DSH 主题：荧光绿选中框、输入框上常驻并追逐跑动的电光边框、微信绿自发消息气泡，输入框整体高 30%。"
+                                        },
+                        "icon":  "https://cdn.jsdelivr.net/npm/dsh-theme-neon-black@1.0.0/icon.svg",
+                        "metadata":  {
+                                         "keywords":  [
+                                                          "deepseek",
+                                                          "deepseek-harness",
+                                                          "dsh",
+                                                          "dsh-plugin",
+                                                          "theme",
+                                                          "dark-theme",
+                                                          "neon",
+                                                          "green"
+                                                      ],
+                                         "labels":  [
+
+                                                    ]
+                                     },
+                        "versions":  [
+                                         {
+                                             "version":  "1.0.0",
+                                             "publishTimestamp":  1795720940,
+                                             "source":  {
+                                                            "type":  "npm"
+                                                        },
+                                             "engines":  {
+                                                             "dsh":  "\u003e=0.2.2-rc.5"
+                                                         }
+                                         }
+                                     ]
+                    }
+                ]
+}
